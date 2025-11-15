@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy</title>
+
+    <!-- Aesthetic Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h2>ShopEasy</h2>
+    <a class="cart-btn" href="cart.html">🛒 Cart</a>
+</header>
+
+<div class="products">
+    <div class="product">
+        <img src="images/watch.jpg" alt="">
+        <h3>Smart Watch</h3>
+        <p>₹1500</p>
+        <button onclick="addToCart('Watch',1500,'images/watch.jpg')">Add</button>
+    </div>
+
+    <div class="product">
+        <img src="images/earphone.jpg" alt="">
+        <h3>Earphones</h3>
+        <p>₹800</p>
+        <button onclick="addToCart('Earphones',800,'images/earphone.jpg')">Add</button>
+    </div>
+
+    <div class="product">
+        <img src="images/shoes.jpg" alt="">
+        <h3>Sports Shoes</h3>
+        <p>₹1200</p>
+        <button onclick="addToCart('Shoes',1200,'images/shoes.jpg')">Add</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
